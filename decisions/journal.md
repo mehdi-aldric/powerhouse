@@ -8,3 +8,4 @@ Format : date | décision | raison
 - 2026-12-16 | Phase 2 validée, sauf Obsidian à installer ; context7 ajouté et testé. Reste à faire : Obsidian, GitHub CLI, réglages d'autorisations, inscription du PC aux mises à jour de sécurité Windows 10 par un administrateur | Faire le point avant la suite
 - 2026-12-16 | Sous-agents chercheur et verificateur créés dans .claude/agents/ (modèle sonnet, sans outil d'écriture) | Déléguer les recherches et les relectures
 - 2026-12-16 | Obsidian installé et ouvert sur C:\Powerhouse ; .obsidian/ exclu de Git ; Phase 2 validée | Obsidian était le dernier élément manquant ; ses réglages sont propres à ce PC
+- 2026-12-16 | Godot 4.8 installé en version portable dans C:\Outils\Godot ; projet d'essai dans C:\Jeux\essai-3d en mode Compatibilité, scène testée avec succès ; connecteur Godot non nécessaire pour l'instant | Claude Code lance Godot directement
