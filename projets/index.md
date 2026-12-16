@@ -1,2 +1,3 @@
 Projets : un sous-dossier par projet.
-Notes : aucune pour l'instant.
+Notes :
+- [kickoff.md](kickoff.md) : projet Kickoff, état et reste à faire
