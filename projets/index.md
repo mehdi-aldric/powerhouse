@@ -1,1 +1,2 @@
-Projets : un sous-dossier par projet (aucun pour l'instant).
+Projets : un sous-dossier par projet.
+Notes : aucune pour l'instant.

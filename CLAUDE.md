@@ -14,8 +14,11 @@ Mehdi apprend : explique chaque nouveau terme technique en une phrase simple.
 - decisions/ : journal.md, une ligne par décision (date, décision, raison)
 - veille/ : rapports de Powerhouse Discovery
 - ressources/ : liens et documentation utiles
-Chaque dossier contient un index.md : lis-le avant d'ouvrir d'autres fichiers.
+
+## Notes
+- Lis l'index.md du dossier concerné avant d'ouvrir d'autres notes.
+- Note chaque décision importante, datée, dans decisions/journal.md.
+- À chaque nouvelle note, mets à jour l'index.md de son dossier.
 
 ## Économie de tokens
 - Ne lis que les fichiers nécessaires à la tâche.
-- Après une décision importante, ajoute-la dans decisions/journal.md.

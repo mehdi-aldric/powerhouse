@@ -1,1 +1,2 @@
-Veille : rapports hebdomadaires de Powerhouse Discovery (aucun pour l'instant).
+Veille : rapports hebdomadaires de Powerhouse Discovery.
+Notes : aucune pour l'instant.

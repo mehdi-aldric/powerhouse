@@ -1,1 +1,2 @@
-Ressources : liens et documentation utiles (vide pour l'instant).
+Ressources : liens et documentation utiles.
+Notes : aucune pour l'instant.
