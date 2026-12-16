@@ -1,2 +1,3 @@
 Recherche : résultats des recherches, un fichier par sujet.
-Notes : aucune pour l'instant.
+Notes :
+- [obsidian.md](obsidian.md) : installer Obsidian sur Windows 10 sans droits administrateur (2026-12-16)
